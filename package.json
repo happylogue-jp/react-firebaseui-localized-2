@@ -1,6 +1,6 @@
 {
   "name": "react-firebaseui-localized-2",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "React wrapper over firebaseui package with simpler localization",
   "main": "dist/index.js",
   "types": "types/index.d.ts",
@@ -39,6 +39,6 @@
     "@babel/runtime": "7.18.0"
   },
   "peerDependencies": {
-    "react": "^16.9.0"
+    "react": "^18.2.0"
   }
 }
